@@ -17,6 +17,7 @@
 - [对象存储防误删：版本控制、软删除、回收站与保留策略](docs/object-storage-versioning-accidental-deletion.md)
 - [长期访问密钥与临时凭证：轮换、禁用，不要把密钥写进云服务器](docs/access-key-rotation-temporary-credentials.md)
 - [云数据库公网地址与白名单：能走专有网络就不要开公网，来源不要写成 0.0.0.0/0](docs/cloud-database-public-access-whitelist-ssl.md)
+- [费用预算与异常预警：先设通知，别等账单出来才发现超支](docs/cost-budget-anomaly-alert.md)
 
 ## 服务说明
 
